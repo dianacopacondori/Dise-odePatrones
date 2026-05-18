@@ -1,0 +1,7 @@
+app/
+├─ data/              (Repositories, Room DAO, Retrofit adapters, DTOs, Mappers)
+├─ domain/            (Entities, UseCases, Interfaces, Value Objects, Result<T>)
+├─ presentation/      (Fragments, ViewModels, UI Adapters, States, Navigation)
+├─ di/                (Manual constructor injection / Hilt modules)
+├─ utils/             (ErrorMapper, Validators, Constants, ResourceLoader)
+└─ test/              (unit/, integration/, ui/ con Espresso)
